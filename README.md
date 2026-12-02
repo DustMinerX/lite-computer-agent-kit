@@ -50,6 +50,17 @@ npm as [`lite-computer-mcp`](https://www.npmjs.com/package/lite-computer-mcp)
 
 The note for `~/.codex/AGENTS.md` is in [`codex/AGENTS-snippet.md`](codex/AGENTS-snippet.md).
 
+## Hermes Agent
+
+```sh
+hermes skills install skills-sh/DustMinerX/lite-computer-agent-kit/skills/lite-space
+hermes mcp add lite-computer --command npx --args -y lite-computer-mcp
+```
+
+The first line installs the skill from skills.sh; the second connects the app
+through the [`lite-computer-mcp`](https://github.com/DustMinerX/lite-computer-mcp)
+bridge.
+
 ## Cursor
 
 Add [`rules/lite-space.md`](rules/lite-space.md) to Cursor's **User Rules**, so it
