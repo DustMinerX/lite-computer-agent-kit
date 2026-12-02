@@ -45,7 +45,7 @@ The note for `~/.codex/AGENTS.md` is in [`codex/AGENTS-snippet.md`](codex/AGENTS
 
 ## Cursor
 
-Add [`rules/lite-space.mdc`](rules/lite-space.mdc) to Cursor's **User Rules**, so it
+Add [`rules/lite-space.md`](rules/lite-space.md) to Cursor's **User Rules**, so it
 applies in every project — or to `.cursor/rules/` in a project that is **not** your
 Showspace; a rules folder inside a Showspace makes files there into instructions for
 the agent. Add the server to `~/.cursor/mcp.json`:
