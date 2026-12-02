@@ -73,8 +73,8 @@ https://lite.computer/help/agent-connection.html.
 New commands usually arrive in the NEXT conversation, so nothing may answer in
 this one. Say two things plainly: whether the settings were saved, and whether
 the tools are reachable yet. Never report the connection as working because a
-file was written. Once reachable there are twenty: `get_guide`, `list_vault`,
-`read_file`, `search`, `get_links`, `get_theme`, `get_diagnostics`,
+file was written. Once reachable there are twenty-one: `get_guide`, `list_vault`,
+`list_comments`, `read_file`, `search`, `get_links`, `get_theme`, `get_diagnostics`,
 `list_spaces`, `switch_space`, `open_file`, `set_view`, `list_windows`,
 `list_displays`, `open_window`, `explode`, `implode`, `set_sidebar`,
 `set_presenting`, `close_tab`, `close_window`. None of them writes, renames or

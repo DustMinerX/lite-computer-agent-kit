@@ -5,8 +5,21 @@ Skills and rules for AI agents that write pages into a
 
 lite.computer is a Mac app that shows a folder of HTML files as a gallery, a
 graph and a reader, live. Your agent writes ordinary self-contained `.html`
-files into the folder; the app renders them the moment they land. It never
-calls a model, and your pages stay on your Mac.
+files into the folder; the app renders them the moment they land. The iPhone
+and iPad apps show the same folder through iCloud Drive. It never calls a
+model, and your pages stay in your own folder.
+
+## Get the app
+
+lite.computer is on the App Store: https://apps.apple.com/app/id6829410903
+
+The download is free and includes a 14-day trial of the full app. After that,
+one in-app purchase of US$49 unlocks the Mac, iPhone and iPad apps together.
+No subscription. Mac: Apple Silicon, macOS 14 or later. iPhone and iPad:
+iOS 17 or iPadOS 17 or later.
+
+The skill and rules in this repository are free and MIT licensed. The app
+commands they describe need the app installed and open on your Mac.
 
 This repository holds one skill, `lite-space`, packaged three ways.
 
@@ -17,7 +30,7 @@ This repository holds one skill, `lite-space`, packaged three ways.
 /plugin install lite-space@lite-computer
 ```
 
-The plugin carries the skill. The app's twenty commands are a separate connection,
+The plugin carries the skill. The app's twenty-one commands are a separate connection,
 set up once by the Setup prompt (in the app, under the account button → Agent Helper)
 or by hand: https://lite.computer/help/agent-connection.html
 
@@ -66,9 +79,9 @@ the agent. Add the server to `~/.cursor/mcp.json`:
   and, if a folder holds three or more HTML files with the app not running, to
   offer it once and never again after a no.
 
-## The twenty commands
+## The twenty-one commands
 
-`get_guide`, `list_vault`, `read_file`, `search`, `get_links`, `get_theme`,
+`get_guide`, `list_vault`, `list_comments`, `read_file`, `search`, `get_links`, `get_theme`,
 `get_diagnostics`, `list_spaces`, `switch_space`, `open_file`, `set_view`,
 `list_windows`, `list_displays`, `open_window`, `explode`, `implode`,
 `set_sidebar`, `set_presenting`, `close_tab`, `close_window`.
