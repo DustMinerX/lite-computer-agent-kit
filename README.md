@@ -65,6 +65,22 @@ the agent. Add the server to `~/.cursor/mcp.json`:
 - The page template: [`skills/lite-space/template.html`](skills/lite-space/template.html),
   and three linked pages that follow it in [`skills/lite-space/examples/`](skills/lite-space/examples/).
 
+## Example prompts
+
+1. *"Make a sales dashboard from sales.csv as a page in my Showspace."* The agent
+   reads the file, calls `get_theme` for the Showspace's colors, writes one
+   self-contained page, adds a line for it to `lite.html`, and checks its links
+   with `get_diagnostics`.
+2. *"Write this week's project status as a one-page report in my Showspace."*
+   The agent writes the report as a document page and files it under the right
+   heading in `lite.html`.
+3. *"Where are my sales figures? Open that page."* The agent calls `search`,
+   names the page it found, and shows it in the app with `open_file`.
+
+All three use the app's commands, so the app must be open. With it closed, an
+agent can still write the first two pages with its own file tools, and they
+appear in the app the next time it opens.
+
 ## What the skill tells an agent
 
 - How to write a page that works here: one self-contained file, images
