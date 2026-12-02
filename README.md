@@ -62,8 +62,8 @@ the agent. Add the server to `~/.cursor/mcp.json`:
   for you is in the app, under the account button → Agent Helper.
 - The MCP server: a local (stdio) program, `/Applications/lite.computer.app/Contents/MacOS/lite-computer --mcp-stdio`,
   answering while the app is open, for the Mac account that runs it. Every client's setting: https://lite.computer/help/agent-connection.html
-- The page template: [`skills/lite-space/template.html`](skills/lite-space/template.html),
-  and three linked pages that follow it in [`skills/lite-space/examples/`](skills/lite-space/examples/).
+- The page template and three linked pages that follow it:
+  [`skills/lite-space/template.md`](skills/lite-space/template.md).
 
 ## Example prompts
 
