@@ -1,11 +1,27 @@
 {
   "name": "lite-space",
+  "displayName": "lite.computer",
   "description": "Write self-contained HTML pages into a lite.computer Showspace, keep its map of content current, and drive the app through its local MCP server.",
-  "version": "1.2.4",
-  "author": { "name": "Veue Management Corp", "email": "support@lite.computer" },
+  "version": "1.2.5",
+  "author": {
+    "name": "Veue Management Corp",
+    "email": "support@lite.computer"
+  },
   "homepage": "https://lite.computer",
+  "documentationUrl": "https://lite.computer/help/agent-connection.html",
+  "supportUrl": "https://lite.computer/resource-center.html",
+  "privacyPolicyUrl": "https://lite.computer/privacy.html",
+  "termsOfServiceUrl": "https://lite.computer/terms.html",
   "repository": "https://github.com/DustMinerX/lite-computer-agent-kit",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
-  "keywords": ["lite.computer", "html", "showspace", "dashboard", "report", "mcp", "macos"]
+  "keywords": [
+    "lite.computer",
+    "html",
+    "showspace",
+    "dashboard",
+    "report",
+    "mcp",
+    "macos"
+  ]
 }
