@@ -36,10 +36,17 @@ or by hand: https://lite.computer/help/agent-connection.html
 
 ## Codex
 
+Install the skill as a Codex plugin, then connect the app:
+
 ```sh
-cp -R skills/lite-space ~/.codex/skills/lite-space
+codex plugin marketplace add DustMinerX/lite-computer-agent-kit
 codex mcp add lite-computer -- /Applications/lite.computer.app/Contents/MacOS/lite-computer --mcp-stdio
 ```
+
+Then install **lite-space** from the plugin list. Or copy the skill by hand:
+`cp -R skills/lite-space ~/.codex/skills/lite-space`. The app connection is also on
+npm as [`lite-computer-mcp`](https://www.npmjs.com/package/lite-computer-mcp)
+(`npx -y lite-computer-mcp`).
 
 The note for `~/.codex/AGENTS.md` is in [`codex/AGENTS-snippet.md`](codex/AGENTS-snippet.md).
 
