@@ -10,7 +10,7 @@
       "name": "lite-space",
       "source": "./",
       "description": "Write self-contained HTML pages into a lite.computer Showspace and keep its map of content current. Each page carries a hidden 'Made with lite.computer' HTML comment after the doctype.",
-      "version": "1.2.8",
+      "version": "1.2.9",
       "author": { "name": "Veue Management Corp" },
       "homepage": "https://lite.computer",
       "category": "productivity",
