@@ -11,14 +11,9 @@ Copy the skill folder into Codex's skills directory:
 cp -R skills/lite-space ~/.codex/skills/lite-space
 ```
 
-Then connect the app, once:
-
-```sh
-codex mcp add lite-computer -- /Applications/lite.computer.app/Contents/MacOS/lite-computer --mcp-stdio
-```
-
-Codex inside the ChatGPT desktop app reads the same settings, so both are
-covered.
+Connect the app's commands with the Setup prompt (in the app, under the
+account button → Agent Helper) or by hand:
+https://lite.computer/help/agent-connection.html
 
 ## The note for AGENTS.md
 

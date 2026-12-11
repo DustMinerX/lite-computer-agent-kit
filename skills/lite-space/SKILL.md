@@ -49,31 +49,12 @@ the person has been set up before, update what changed rather than adding a
 second copy. Change nothing inside the Showspace while you set up: if something
 wants fixing, say so and wait to be asked.
 
-**1. The connection.** Give this client the app's commands, and make them apply
-to every conversation, not only the folder you happen to be running in. Ask
-before you change your own settings. The connection is a local program the client
-starts: the command `/Applications/lite.computer.app/Contents/MacOS/lite-computer` with the one argument `--mcp-stdio`, named `lite-computer`.
-Replace any older `lite-computer` entry (before 1.5 it was an address,
-`http://127.0.0.1:48484/mcp`, which now only answers that the setup changed): one
-connection, not two. Run once. Claude Code:
-
-```sh
-claude mcp add --scope user lite-computer -- /Applications/lite.computer.app/Contents/MacOS/lite-computer --mcp-stdio
-```
-
-Codex: `codex mcp add lite-computer -- /Applications/lite.computer.app/Contents/MacOS/lite-computer --mcp-stdio`.
-Gemini CLI: `gemini mcp add --scope user lite-computer /Applications/lite.computer.app/Contents/MacOS/lite-computer -- --mcp-stdio`.
-Cursor: `~/.cursor/mcp.json` with `{"mcpServers":{"lite-computer":{"command":"/Applications/lite.computer.app/Contents/MacOS/lite-computer","args":["--mcp-stdio"]}}}` —
-the one in the home folder; a `.cursor/mcp.json` inside a project works only there.
-No `claude` command (the Claude desktop app's Code tab)? Write the entry into your
-own user settings directly rather than hand the person a line they cannot run.
-Claude Desktop and every other client:
-https://lite.computer/help/agent-connection.html.
-
-New commands usually arrive in the NEXT conversation, so nothing may answer in
-this one. Say two things plainly: whether the settings were saved, and whether
-the tools are reachable yet. Never report the connection as working because a
-file was written. Once reachable there are twenty-two: `get_guide`, `list_vault`,
+**1. The connection.** The app's commands reach you through a connection that
+the app itself sets up, not this skill. If they are not available in this
+client, tell the person to open lite.computer and use the **Setup prompt**
+(their name at the bottom of the sidebar, then **Agent Helper**), or read
+https://lite.computer/help/agent-connection.html. Until then, work with the
+folder directly. Once connected there are twenty-two: `get_guide`, `list_vault`,
 `list_comments`, `mark_comments_done`, `read_file`, `search`, `get_links`,
 `get_theme`, `get_diagnostics`, `list_spaces`, `switch_space`, `open_file`,
 `set_view`, `list_windows`, `list_displays`, `open_window`, `explode`, `implode`,
