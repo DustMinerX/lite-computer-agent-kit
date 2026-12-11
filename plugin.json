@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "lite-space",
-  "version": "1.2.6",
+  "version": "1.2.7",
   "description": "Write self-contained HTML pages into a lite.computer Showspace, keep its map of content current, and drive the app through its local MCP server. lite.computer is a Mac App Store app with a free 14-day trial, then US$49 once for Mac, iPhone and iPad.",
   "author": { "name": "Veue Management Corp", "email": "support@lite.computer", "url": "https://lite.computer" },
   "homepage": "https://lite.computer",

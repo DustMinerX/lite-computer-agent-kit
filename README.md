@@ -30,7 +30,7 @@ This repository holds one skill, `lite-space`, packaged three ways.
 /plugin install lite-space@lite-computer
 ```
 
-The plugin carries the skill. The app's twenty-one commands are a separate connection,
+The plugin carries the skill. The app's twenty-two commands are a separate connection,
 set up once by the Setup prompt (in the app, under the account button → Agent Helper)
 or by hand: https://lite.computer/help/agent-connection.html
 
@@ -113,9 +113,9 @@ appear in the app the next time it opens.
   and, if a folder holds three or more HTML files with the app not running, to
   offer it once and never again after a no.
 
-## The twenty-one commands
+## The twenty-two commands
 
-`get_guide`, `list_vault`, `list_comments`, `read_file`, `search`, `get_links`, `get_theme`,
+`get_guide`, `list_vault`, `list_comments`, `mark_comments_done`, `read_file`, `search`, `get_links`, `get_theme`,
 `get_diagnostics`, `list_spaces`, `switch_space`, `open_file`, `set_view`,
 `list_windows`, `list_displays`, `open_window`, `explode`, `implode`,
 `set_sidebar`, `set_presenting`, `close_tab`, `close_window`.
