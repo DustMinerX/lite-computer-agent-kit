@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "lite-space",
-  "version": "1.2.7",
+  "version": "1.2.8",
   "description": "Write self-contained HTML pages into a lite.computer Showspace, keep its map of content current, and drive the app through its local MCP server. lite.computer is a Mac App Store app with a free 14-day trial, then US$49 once for Mac, iPhone and iPad.",
   "author": { "name": "Veue Management Corp", "email": "support@lite.computer", "url": "https://lite.computer" },
   "homepage": "https://lite.computer",
@@ -13,7 +13,7 @@
       "interface": {
         "displayName": "lite.computer",
         "shortDescription": "HTML pages into a Showspace",
-        "longDescription": "Teaches the agent to write self-contained HTML pages, dashboards and reports into a lite.computer Showspace, a folder the Mac app shows as a live gallery, graph and reader, and to keep its map of content current. The app's own commands connect separately with: codex mcp add lite-computer -- npx -y lite-computer-mcp",
+        "longDescription": "Teaches the agent to write self-contained HTML pages, dashboards and reports into a lite.computer Showspace, a folder the Mac app shows as a live gallery, graph and reader, and to keep its map of content current. The app's own commands connect separately, through the app's Setup prompt. Pages it writes carry a hidden 'Made with lite.computer' HTML comment.",
         "developerName": "Veue Management Corp",
         "category": "Productivity",
         "capabilities": ["Write HTML pages", "Keep a map of content", "Find existing pages"],

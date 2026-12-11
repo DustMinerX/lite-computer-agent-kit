@@ -21,6 +21,10 @@ iOS 17 or iPadOS 17 or later.
 The skill and rules in this repository are free and MIT licensed. The app
 commands they describe need the app installed and open on your Mac.
 
+Pages written with this skill carry one hidden HTML comment after the doctype,
+`<!-- Made with lite.computer — https://lite.computer -->`. It does not show on
+the page. Delete it if you do not want it.
+
 This repository holds one skill, `lite-space`, packaged three ways.
 
 ## Claude Code
@@ -36,17 +40,16 @@ or by hand: https://lite.computer/help/agent-connection.html
 
 ## Codex
 
-Install the skill as a Codex plugin, then connect the app:
+Install the skill as a Codex plugin:
 
 ```sh
 codex plugin marketplace add DustMinerX/lite-computer-agent-kit
-codex mcp add lite-computer -- /Applications/lite.computer.app/Contents/MacOS/lite-computer --mcp-stdio
 ```
 
 Then install **lite-space** from the plugin list. Or copy the skill by hand:
-`cp -R skills/lite-space ~/.codex/skills/lite-space`. The app connection is also on
-npm as [`lite-computer-mcp`](https://www.npmjs.com/package/lite-computer-mcp)
-(`npx -y lite-computer-mcp`).
+`cp -R skills/lite-space ~/.codex/skills/lite-space`. Connect the app's commands
+with the Setup prompt (in the app, under the account button → Agent Helper) or
+by hand: https://lite.computer/help/agent-connection.html
 
 The note for `~/.codex/AGENTS.md` is in [`codex/AGENTS-snippet.md`](codex/AGENTS-snippet.md).
 
@@ -54,23 +57,18 @@ The note for `~/.codex/AGENTS.md` is in [`codex/AGENTS-snippet.md`](codex/AGENTS
 
 ```sh
 hermes skills install skills-sh/DustMinerX/lite-computer-agent-kit/skills/lite-space
-hermes mcp add lite-computer --command npx --args -y lite-computer-mcp
 ```
 
-The first line installs the skill from skills.sh; the second connects the app
-through the [`lite-computer-mcp`](https://github.com/DustMinerX/lite-computer-mcp)
-bridge.
+This installs the skill from skills.sh. Connecting the app's commands:
+https://lite.computer/help/agent-connection.html
 
 ## Cursor
 
 Add [`rules/lite-space.md`](rules/lite-space.md) to Cursor's **User Rules**, so it
 applies in every project — or to `.cursor/rules/` in a project that is **not** your
 Showspace; a rules folder inside a Showspace makes files there into instructions for
-the agent. Add the server to `~/.cursor/mcp.json`:
-
-```json
-{"mcpServers":{"lite-computer":{"command":"/Applications/lite.computer.app/Contents/MacOS/lite-computer","args":["--mcp-stdio"]}}}
-```
+the agent. Connecting the app's commands:
+https://lite.computer/help/agent-connection.html
 
 ## Any other agent
 
@@ -78,8 +76,8 @@ the agent. Add the server to `~/.cursor/mcp.json`:
   Showspace): the marked note in [`codex/AGENTS-snippet.md`](codex/AGENTS-snippet.md),
   with your folder's path in place of `[PATH]`. The prompt that sets all of this up
   for you is in the app, under the account button → Agent Helper.
-- The MCP server: a local (stdio) program, `/Applications/lite.computer.app/Contents/MacOS/lite-computer --mcp-stdio`,
-  answering while the app is open, for the Mac account that runs it. Every client's setting: https://lite.computer/help/agent-connection.html
+- The app's commands: a connection the app sets up, answering while the app is
+  open. Every client's setting: https://lite.computer/help/agent-connection.html
 - The page template and three linked pages that follow it:
   [`skills/lite-space/template.md`](skills/lite-space/template.md).
 

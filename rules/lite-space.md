@@ -37,9 +37,8 @@ I use lite.computer. My Showspace is the folder at [PATH]. When I ask for a repo
 **Page rules.** With the connection, call `get_guide` once per session. Without it,
 they are at https://lite.computer/llms.txt.
 
-**The connection.** Add to `~/.cursor/mcp.json` (the home one, so it works in every project):
-`{"mcpServers":{"lite-computer":{"command":"/Applications/lite.computer.app/Contents/MacOS/lite-computer","args":["--mcp-stdio"]}}}`,
-replacing any older `lite-computer` entry.
+**The connection.** The app sets it up: its Setup prompt (account button →
+Agent Helper), or https://lite.computer/help/agent-connection.html.
 Twenty-two tools: `get_guide`, `list_vault`, `list_comments`, `mark_comments_done`, `read_file`, `search`, `get_links`,
 `get_theme`, `get_diagnostics`, `list_spaces`, `switch_space`, `open_file`,
 `set_view`, `list_windows`, `list_displays`, `open_window`, `explode`, `implode`,
