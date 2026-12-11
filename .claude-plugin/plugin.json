@@ -1,7 +1,7 @@
 {
   "name": "lite-space",
   "displayName": "lite.computer",
-  "description": "Write self-contained HTML pages into a lite.computer Showspace, keep its map of content current, and drive the app through its local MCP server.",
+  "description": "Write self-contained HTML pages into a lite.computer Showspace and keep its map of content current. Each page carries a hidden 'Made with lite.computer' HTML comment after the doctype.",
   "version": "1.2.8",
   "author": {
     "name": "Veue Management Corp",
